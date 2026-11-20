@@ -1,0 +1,113 @@
+{
+  "status": "ok",
+  "data": [
+    {
+      "audit_id": "egress_0042",
+      "collector_id": "coll_bengaluru_01",
+      "payload_id": "a1b2c3d4-0001-4000-8000-000000000001",
+      "fields_sent": [
+        "payload_id",
+        "tenant_id",
+        "collector_id",
+        "source_id",
+        "event_type",
+        "event_time_utc",
+        "source_timezone",
+        "data.cpu_pct",
+        "data.service_available"
+      ],
+      "fields_redacted": ["raw_hostname", "raw_user"],
+      "content_hash": "sha256:9f8e1c4a7b2d...c21a",
+      "queued_at_utc": "2026-11-20T10:00:03Z",
+      "sent_at_utc": "2026-11-20T10:00:04Z"
+    },
+    {
+      "audit_id": "egress_0043",
+      "collector_id": "coll_bengaluru_01",
+      "payload_id": "a1b2c3d4-0016-4000-8000-000000000016",
+      "fields_sent": [
+        "payload_id",
+        "tenant_id",
+        "collector_id",
+        "source_id",
+        "event_type",
+        "event_time_utc",
+        "source_timezone",
+        "data.cpu_pct",
+        "data.memory_pct",
+        "data.disk_pct",
+        "data.service_available",
+        "data.service_name"
+      ],
+      "fields_redacted": ["raw_hostname", "raw_user", "raw_process_list"],
+      "content_hash": "sha256:71ba0d93e5f4...a9c2",
+      "queued_at_utc": "2026-11-20T10:15:03Z",
+      "sent_at_utc": "2026-11-20T10:15:04Z"
+    },
+    {
+      "audit_id": "egress_0044",
+      "collector_id": "coll_bengaluru_01",
+      "payload_id": "a1b2c3d4-0023-4000-8000-000000000023",
+      "fields_sent": [
+        "payload_id",
+        "tenant_id",
+        "collector_id",
+        "source_id",
+        "event_type",
+        "event_time_utc",
+        "source_timezone",
+        "data.bandwidth_mbps",
+        "data.latency_ms",
+        "data.packet_loss_pct",
+        "data.connectivity_status"
+      ],
+      "fields_redacted": ["raw_ip", "raw_interface"],
+      "content_hash": "sha256:3d7c11fe8a02...4b60",
+      "queued_at_utc": "2026-11-20T10:12:03Z",
+      "sent_at_utc": "2026-11-20T10:12:04Z"
+    },
+    {
+      "audit_id": "egress_0045",
+      "collector_id": "coll_bengaluru_01",
+      "payload_id": "a1b2c3d4-0033-4000-8000-000000000033",
+      "fields_sent": [
+        "payload_id",
+        "tenant_id",
+        "collector_id",
+        "source_id",
+        "event_type",
+        "event_time_utc",
+        "source_timezone",
+        "data.event_category",
+        "data.severity",
+        "data.count",
+        "data.window_seconds",
+        "data.context"
+      ],
+      "fields_redacted": ["raw_username", "raw_ip", "bearer_token"],
+      "content_hash": "sha256:ae42f0c7d319...88de",
+      "queued_at_utc": "2026-11-20T10:13:03Z",
+      "sent_at_utc": "2026-11-20T10:13:04Z"
+    },
+    {
+      "audit_id": "egress_0046",
+      "collector_id": "coll_bengaluru_01",
+      "payload_id": "a1b2c3d4-0012-4000-8000-000000000012",
+      "fields_sent": [
+        "payload_id",
+        "tenant_id",
+        "collector_id",
+        "source_id",
+        "event_type",
+        "event_time_utc",
+        "source_timezone",
+        "data.cpu_pct",
+        "data.service_available"
+      ],
+      "fields_redacted": ["raw_hostname"],
+      "content_hash": "sha256:5c81be27f4a0...1d3f",
+      "queued_at_utc": "2026-11-20T10:11:03Z",
+      "sent_at_utc": "2026-11-20T10:11:04Z"
+    }
+  ]
+}

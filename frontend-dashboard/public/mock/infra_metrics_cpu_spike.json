@@ -1,0 +1,175 @@
+{
+  "status": "ok",
+  "data": [
+    {
+      "payload_id": "a1b2c3d4-0013-4000-8000-000000000013",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "infrastructure_metrics",
+      "event_time_utc": "2026-11-20T10:12:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:12:05Z",
+      "data": {
+        "cpu_pct": 48.2,
+        "memory_pct": 65.1,
+        "disk_pct": 72.4,
+        "service_available": true,
+        "service_name": "db-primary"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0014-4000-8000-000000000014",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "infrastructure_metrics",
+      "event_time_utc": "2026-11-20T10:13:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:13:05Z",
+      "data": {
+        "cpu_pct": 52.7,
+        "memory_pct": 66.8,
+        "disk_pct": 72.5,
+        "service_available": true,
+        "service_name": "db-primary"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0015-4000-8000-000000000015",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "infrastructure_metrics",
+      "event_time_utc": "2026-11-20T10:14:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:14:05Z",
+      "data": {
+        "cpu_pct": 63.4,
+        "memory_pct": 71.2,
+        "disk_pct": 73.0,
+        "service_available": true,
+        "service_name": "db-primary"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0016-4000-8000-000000000016",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "infrastructure_metrics",
+      "event_time_utc": "2026-11-20T10:15:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:15:05Z",
+      "data": {
+        "cpu_pct": 95.0,
+        "memory_pct": 78.4,
+        "disk_pct": 74.1,
+        "service_available": true,
+        "service_name": "db-primary"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0017-4000-8000-000000000017",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "infrastructure_metrics",
+      "event_time_utc": "2026-11-20T10:16:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:16:05Z",
+      "data": {
+        "cpu_pct": 92.3,
+        "memory_pct": 79.1,
+        "disk_pct": 74.3,
+        "service_available": true,
+        "service_name": "db-primary"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0018-4000-8000-000000000018",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "infrastructure_metrics",
+      "event_time_utc": "2026-11-20T10:17:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:17:05Z",
+      "data": {
+        "cpu_pct": 88.9,
+        "memory_pct": 80.3,
+        "disk_pct": 74.5,
+        "service_available": true,
+        "service_name": "db-primary"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0019-4000-8000-000000000019",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "infrastructure_metrics",
+      "event_time_utc": "2026-11-20T10:18:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:18:05Z",
+      "data": {
+        "cpu_pct": 81.5,
+        "memory_pct": 78.9,
+        "disk_pct": 74.6,
+        "service_available": true,
+        "service_name": "db-primary"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0020-4000-8000-000000000020",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "infrastructure_metrics",
+      "event_time_utc": "2026-11-20T10:19:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:19:05Z",
+      "data": {
+        "cpu_pct": 67.2,
+        "memory_pct": 74.1,
+        "disk_pct": 74.6,
+        "service_available": true,
+        "service_name": "db-primary"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0021-4000-8000-000000000021",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "infrastructure_metrics",
+      "event_time_utc": "2026-11-20T10:20:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:20:05Z",
+      "data": {
+        "cpu_pct": 55.8,
+        "memory_pct": 70.2,
+        "disk_pct": 74.7,
+        "service_available": true,
+        "service_name": "db-primary"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0022-4000-8000-000000000022",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "infrastructure_metrics",
+      "event_time_utc": "2026-11-20T10:21:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:21:05Z",
+      "data": {
+        "cpu_pct": 46.1,
+        "memory_pct": 66.5,
+        "disk_pct": 74.7,
+        "service_available": true,
+        "service_name": "db-primary"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "status": "ok",
+  "data": [
+    {
+      "collector_id": "coll_bengaluru_01",
+      "tenant_id": "tenant_acme",
+      "online": true,
+      "last_seen_utc": "2026-11-20T10:20:58Z",
+      "collector_version": "1.2.0",
+      "resource_cpu_pct": 3.2,
+      "resource_memory_mb": 128,
+      "config_status": "valid",
+      "health_state": "Excellent"
+    },
+    {
+      "collector_id": "coll_bengaluru_01",
+      "tenant_id": "tenant_acme",
+      "online": true,
+      "last_seen_utc": "2026-11-20T10:21:58Z",
+      "collector_version": "1.2.0",
+      "resource_cpu_pct": 4.1,
+      "resource_memory_mb": 132,
+      "config_status": "valid",
+      "health_state": "Good"
+    },
+    {
+      "collector_id": "coll_bengaluru_01",
+      "tenant_id": "tenant_acme",
+      "online": true,
+      "last_seen_utc": "2026-11-20T10:22:58Z",
+      "collector_version": "1.2.0",
+      "resource_cpu_pct": 12.7,
+      "resource_memory_mb": 148,
+      "config_status": "pending_update",
+      "health_state": "Fair"
+    },
+    {
+      "collector_id": "coll_bengaluru_01",
+      "tenant_id": "tenant_acme",
+      "online": false,
+      "last_seen_utc": "2026-11-20T10:23:12Z",
+      "collector_version": "1.2.0",
+      "resource_cpu_pct": 0.0,
+      "resource_memory_mb": 0,
+      "config_status": "invalid",
+      "health_state": "Poor"
+    },
+    {
+      "collector_id": "coll_mumbai_02",
+      "tenant_id": "tenant_acme",
+      "online": true,
+      "last_seen_utc": "2026-11-20T10:24:58Z",
+      "collector_version": "1.2.0",
+      "resource_cpu_pct": 2.8,
+      "resource_memory_mb": 112,
+      "config_status": "valid",
+      "health_state": "Excellent"
+    }
+  ]
+}

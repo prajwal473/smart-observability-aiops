@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "data": [
+    {
+      "incident_id": "inc_0001",
+      "tenant_id": "tenant_acme",
+      "title": "CPU anomaly on src_7f3a9c",
+      "severity": "high",
+      "status": "open",
+      "opened_at_utc": "2026-11-20T10:15:10Z",
+      "updated_at_utc": "2026-11-20T10:15:10Z",
+      "affected_source_ids": ["src_7f3a9c"],
+      "contributing_anomaly_ids": ["anom_0007"],
+      "recommendation_id": "rec_0003"
+    },
+    {
+      "incident_id": "inc_0002",
+      "tenant_id": "tenant_acme",
+      "title": "Network latency and packet loss spike on src_7f3a9c",
+      "severity": "critical",
+      "status": "acknowledged",
+      "opened_at_utc": "2026-11-20T10:17:12Z",
+      "updated_at_utc": "2026-11-20T10:18:20Z",
+      "affected_source_ids": ["src_7f3a9c"],
+      "contributing_anomaly_ids": ["anom_0008", "anom_0009"],
+      "recommendation_id": "rec_0004"
+    },
+    {
+      "incident_id": "inc_0003",
+      "tenant_id": "tenant_acme",
+      "title": "Repeated authentication failures on src_7f3a9c",
+      "severity": "high",
+      "status": "open",
+      "opened_at_utc": "2026-11-20T10:16:12Z",
+      "updated_at_utc": "2026-11-20T10:19:05Z",
+      "affected_source_ids": ["src_7f3a9c"],
+      "contributing_anomaly_ids": ["anom_0010"],
+      "recommendation_id": "rec_0005"
+    },
+    {
+      "incident_id": "inc_0004",
+      "tenant_id": "tenant_acme",
+      "title": "Service availability dip on db-primary",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at_utc": "2026-11-20T10:05:30Z",
+      "updated_at_utc": "2026-11-20T10:09:45Z",
+      "affected_source_ids": ["src_7f3a9c"],
+      "contributing_anomaly_ids": ["anom_0006"],
+      "recommendation_id": "rec_0006"
+    },
+    {
+      "incident_id": "inc_0005",
+      "tenant_id": "tenant_acme",
+      "title": "Collector resource drift on src_7f3a9c",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at_utc": "2026-11-20T10:22:15Z",
+      "updated_at_utc": "2026-11-20T10:23:40Z",
+      "affected_source_ids": ["src_7f3a9c"],
+      "contributing_anomaly_ids": ["anom_0005"],
+      "recommendation_id": "rec_0007"
+    }
+  ]
+}

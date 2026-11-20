@@ -1,0 +1,61 @@
+{
+  "status": "ok",
+  "data": [
+    {
+      "recommendation_id": "rec_0003",
+      "tenant_id": "tenant_acme",
+      "incident_id": "inc_0001",
+      "text": "CPU on src_7f3a9c is 16.6 standard deviations above its baseline with no corresponding traffic increase — investigate for a runaway process or memory leak.",
+      "confidence": 0.87,
+      "contributing_signals": [
+        { "anomaly_id": "anom_0007", "metric": "cpu_pct", "z_score": 16.6 }
+      ],
+      "generated_at_utc": "2026-11-20T10:15:11Z"
+    },
+    {
+      "recommendation_id": "rec_0004",
+      "tenant_id": "tenant_acme",
+      "incident_id": "inc_0002",
+      "text": "Latency and packet loss on src_7f3a9c rose together while bandwidth stayed within baseline — investigate network path degradation rather than an application-only cause.",
+      "confidence": 0.91,
+      "contributing_signals": [
+        { "anomaly_id": "anom_0008", "metric": "latency_ms", "z_score": 21.6 },
+        { "anomaly_id": "anom_0009", "metric": "packet_loss_pct", "z_score": 40.0 }
+      ],
+      "generated_at_utc": "2026-11-20T10:18:25Z"
+    },
+    {
+      "recommendation_id": "rec_0005",
+      "tenant_id": "tenant_acme",
+      "incident_id": "inc_0003",
+      "text": "The failed-login count for src_7f3a9c is far above its rolling baseline with no matching change in other metadata — review authentication policy for this pseudonymous source.",
+      "confidence": 0.83,
+      "contributing_signals": [
+        { "anomaly_id": "anom_0010", "metric": "count", "z_score": 17.8 }
+      ],
+      "generated_at_utc": "2026-11-20T10:16:20Z"
+    },
+    {
+      "recommendation_id": "rec_0006",
+      "tenant_id": "tenant_acme",
+      "incident_id": "inc_0004",
+      "text": "Service availability on db-primary dipped briefly while resource metrics stayed stable — check the service restart window and confirm the dependency that triggered it.",
+      "confidence": 0.74,
+      "contributing_signals": [
+        { "anomaly_id": "anom_0006", "metric": "service_available", "z_score": 4.2 }
+      ],
+      "generated_at_utc": "2026-11-20T10:09:48Z"
+    },
+    {
+      "recommendation_id": "rec_0007",
+      "tenant_id": "tenant_acme",
+      "incident_id": "inc_0005",
+      "text": "Collector resource usage on src_7f3a9c drifted above its recent baseline without a matching telemetry spike — review collector resource limits at the next maintenance window.",
+      "confidence": 0.68,
+      "contributing_signals": [
+        { "anomaly_id": "anom_0005", "metric": "resource_cpu_pct", "z_score": 3.4 }
+      ],
+      "generated_at_utc": "2026-11-20T10:23:43Z"
+    }
+  ]
+}

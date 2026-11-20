@@ -1,0 +1,165 @@
+{
+  "status": "ok",
+  "data": [
+    {
+      "payload_id": "a1b2c3d4-0023-4000-8000-000000000023",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "network_metrics",
+      "event_time_utc": "2026-11-20T10:12:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:12:05Z",
+      "data": {
+        "bandwidth_mbps": 842.5,
+        "latency_ms": 24.1,
+        "packet_loss_pct": 0.1,
+        "connectivity_status": "up"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0024-4000-8000-000000000024",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "network_metrics",
+      "event_time_utc": "2026-11-20T10:13:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:13:05Z",
+      "data": {
+        "bandwidth_mbps": 838.2,
+        "latency_ms": 26.8,
+        "packet_loss_pct": 0.1,
+        "connectivity_status": "up"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0025-4000-8000-000000000025",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "network_metrics",
+      "event_time_utc": "2026-11-20T10:14:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:14:05Z",
+      "data": {
+        "bandwidth_mbps": 831.7,
+        "latency_ms": 31.2,
+        "packet_loss_pct": 0.2,
+        "connectivity_status": "up"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0026-4000-8000-000000000026",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "network_metrics",
+      "event_time_utc": "2026-11-20T10:15:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:15:05Z",
+      "data": {
+        "bandwidth_mbps": 819.4,
+        "latency_ms": 58.7,
+        "packet_loss_pct": 0.4,
+        "connectivity_status": "up"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0027-4000-8000-000000000027",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "network_metrics",
+      "event_time_utc": "2026-11-20T10:16:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:16:05Z",
+      "data": {
+        "bandwidth_mbps": 802.1,
+        "latency_ms": 142.3,
+        "packet_loss_pct": 1.8,
+        "connectivity_status": "degraded"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0028-4000-8000-000000000028",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "network_metrics",
+      "event_time_utc": "2026-11-20T10:17:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:17:05Z",
+      "data": {
+        "bandwidth_mbps": 788.9,
+        "latency_ms": 218.6,
+        "packet_loss_pct": 3.4,
+        "connectivity_status": "degraded"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0029-4000-8000-000000000029",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "network_metrics",
+      "event_time_utc": "2026-11-20T10:18:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:18:05Z",
+      "data": {
+        "bandwidth_mbps": 761.3,
+        "latency_ms": 246.1,
+        "packet_loss_pct": 4.2,
+        "connectivity_status": "down"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0030-4000-8000-000000000030",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "network_metrics",
+      "event_time_utc": "2026-11-20T10:19:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:19:05Z",
+      "data": {
+        "bandwidth_mbps": 779.6,
+        "latency_ms": 201.4,
+        "packet_loss_pct": 3.1,
+        "connectivity_status": "degraded"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0031-4000-8000-000000000031",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "network_metrics",
+      "event_time_utc": "2026-11-20T10:20:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:20:05Z",
+      "data": {
+        "bandwidth_mbps": 812.8,
+        "latency_ms": 96.2,
+        "packet_loss_pct": 0.9,
+        "connectivity_status": "up"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0032-4000-8000-000000000032",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "network_metrics",
+      "event_time_utc": "2026-11-20T10:21:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:21:05Z",
+      "data": {
+        "bandwidth_mbps": 835.4,
+        "latency_ms": 35.7,
+        "packet_loss_pct": 0.2,
+        "connectivity_status": "up"
+      }
+    }
+  ]
+}

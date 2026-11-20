@@ -1,0 +1,141 @@
+{
+  "status": "ok",
+  "data": [
+    {
+      "payload_id": "a1b2c3d4-0033-4000-8000-000000000033",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "security_events",
+      "event_time_utc": "2026-11-20T10:13:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:13:05Z",
+      "data": {
+        "event_category": "auth_failure_burst",
+        "severity": "high",
+        "count": 14,
+        "window_seconds": 60,
+        "context": "repeated failed logins against a single pseudonymous source within window"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0034-4000-8000-000000000034",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "security_events",
+      "event_time_utc": "2026-11-20T10:14:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:14:05Z",
+      "data": {
+        "event_category": "auth_failure_burst",
+        "severity": "high",
+        "count": 18,
+        "window_seconds": 60,
+        "context": "repeated failed logins against a single pseudonymous source within window"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0035-4000-8000-000000000035",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "security_events",
+      "event_time_utc": "2026-11-20T10:15:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:15:05Z",
+      "data": {
+        "event_category": "auth_failure_burst",
+        "severity": "critical",
+        "count": 24,
+        "window_seconds": 60,
+        "context": "repeated failed logins against a single pseudonymous source within window"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0036-4000-8000-000000000036",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "security_events",
+      "event_time_utc": "2026-11-20T10:16:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:16:05Z",
+      "data": {
+        "event_category": "auth_failure_burst",
+        "severity": "critical",
+        "count": 28,
+        "window_seconds": 60,
+        "context": "repeated failed logins against a single pseudonymous source within window"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0037-4000-8000-000000000037",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "security_events",
+      "event_time_utc": "2026-11-20T10:17:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:17:05Z",
+      "data": {
+        "event_category": "suspicious_activity",
+        "severity": "medium",
+        "count": 6,
+        "window_seconds": 60,
+        "context": "unusual sequence of metadata-only events from a pseudonymous source"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0038-4000-8000-000000000038",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "security_events",
+      "event_time_utc": "2026-11-20T10:18:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:18:05Z",
+      "data": {
+        "event_category": "connectivity_breach_attempt",
+        "severity": "medium",
+        "count": 3,
+        "window_seconds": 60,
+        "context": "rejected connection attempts summarized without raw addresses"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0039-4000-8000-000000000039",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "security_events",
+      "event_time_utc": "2026-11-20T10:19:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:19:05Z",
+      "data": {
+        "event_category": "auth_failure_burst",
+        "severity": "high",
+        "count": 21,
+        "window_seconds": 60,
+        "context": "repeated failed logins against a single pseudonymous source within window"
+      }
+    },
+    {
+      "payload_id": "a1b2c3d4-0040-4000-8000-000000000040",
+      "tenant_id": "tenant_acme",
+      "collector_id": "coll_bengaluru_01",
+      "source_id": "src_7f3a9c",
+      "event_type": "security_events",
+      "event_time_utc": "2026-11-20T10:20:03Z",
+      "source_timezone": "Asia/Kolkata",
+      "received_at_utc": "2026-11-20T10:20:05Z",
+      "data": {
+        "event_category": "suspicious_activity",
+        "severity": "low",
+        "count": 2,
+        "window_seconds": 60,
+        "context": "minor deviation in summarized event category mix"
+      }
+    }
+  ]
+}
