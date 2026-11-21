@@ -58,6 +58,13 @@ function latestByTime<T extends { event_time_utc: string }>(records: T[]): T | u
   }, undefined);
 }
 
+/** Counts only seeded keys; unexpected enum values are ignored instead of producing NaN entries. */
+function countKnownValue<K extends string>(counts: Record<K, number>, value: string): void {
+  if (Object.prototype.hasOwnProperty.call(counts, value)) {
+    counts[value as K] += 1;
+  }
+}
+
 function LoadingBlock() {
   return (
     <div
@@ -197,8 +204,8 @@ export function OverviewPage() {
               const configCounts = { valid: 0, pending_update: 0, invalid: 0 };
 
               for (const collector of latest) {
-                healthCounts[collector.health_state] += 1;
-                configCounts[collector.config_status] += 1;
+                countKnownValue(healthCounts, collector.health_state);
+                countKnownValue(configCounts, collector.config_status);
               }
 
               return (

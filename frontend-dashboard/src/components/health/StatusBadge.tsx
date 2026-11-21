@@ -19,16 +19,25 @@ const dotStyles: Record<HealthStateValue, string> = {
   Poor: 'bg-rose-400',
 };
 
+/** Neutral presentation for values outside the documented closed set. */
+const FALLBACK_STATE_STYLE = 'border-slate-700 bg-slate-800/60 text-slate-300';
+const FALLBACK_DOT_STYLE = 'bg-slate-500';
+
 export function StatusBadge({ state, showDot = true }: StatusBadgeProps) {
+  const displayState = state || 'Unknown';
+  const isKnownState = Object.prototype.hasOwnProperty.call(stateStyles, state);
+  const stateStyle = isKnownState ? stateStyles[state] : FALLBACK_STATE_STYLE;
+  const dotStyle = isKnownState ? dotStyles[state] : FALLBACK_DOT_STYLE;
+
   return (
     <span
-      aria-label={`Health state: ${state}`}
-      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-medium ${stateStyles[state]}`}
+      aria-label={`Health state: ${displayState}`}
+      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-medium ${stateStyle}`}
     >
       {showDot && (
-        <span className={`h-1.5 w-1.5 rounded-full ${dotStyles[state]}`} aria-hidden="true" />
+        <span className={`h-1.5 w-1.5 rounded-full ${dotStyle}`} aria-hidden="true" />
       )}
-      {state}
+      {displayState}
     </span>
   );
 }
